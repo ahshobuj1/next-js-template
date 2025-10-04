@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+
+@theme {
+  /* fonts */
+  --font-poppins: var(--font-poppins), sans-serif;
+  --font-roboto: var(--font-roboto), sans-serif;
+
+  /* colors */
+  --color-primary: #3ba334;
+  --color-secondary: #3ba334;
+}
+
+@layer base {
+  body {
+    @apply m-0 p-0 box-border font-poppins;
+  }
+  h1 {
+    @apply text-3xl text-gray-800 font-bold;
+  }
+  p {
+    @apply text-base text-gray-700;
+  }
+}
+
+@layer components {
+  .contain {
+    @apply max-w-[1280px] mx-auto px-4 lg:px-0;
+  }
+  .button {
+    @apply font-poppins bg-secondary rounded-lg cursor-pointer shadow-[0_8px_16px_0_#39A4323D] hover:scale-105 transition-all duration-300 py-[10px] px-[26px] text-white text-base font-medium;
+  }
+}
